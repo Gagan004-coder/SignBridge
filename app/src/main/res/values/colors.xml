@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- AccessiComm aPrimary Colors (Blue - Trust, Communication) -->
+    <color name="accessicomm_primary">#FF1976D2</color>
+    <color name="accessicomm_primary_variant">#FF1565C0</color>
+    <color name="accessicomm_secondary">#FF03DAC6</color>
+    <color name="accessicomm_secondary_variant">#FF018786</color>
+
+    <!-- On colors for primary -->
+    <color name="accessicomm_on_primary">#FFFFFFFF</color>
+    <color name="accessicomm_on_secondary">#FF000000</color>
+
+    <!-- Surface colors -->
+    <color name="accessicomm_surface">#FFFFFFFF</color>
+    <color name="accessicomm_on_surface">#FF1C1B1F</color>
+    <color name="accessicomm_background">#FFFEFBFF</color>
+    <color name="accessicomm_on_background">#FF1C1B1F</color>
+
+    <!-- Error colors -->
+    <color name="accessicomm_error">#FFBA1A1A</color>
+    <color name="accessicomm_on_error">#FFFFFFFF</color>
+
+    <!-- High Contrast Colors (WCAG AAA compliant) -->
+    <color name="accessicomm_high_contrast_primary">#FF0000FF</color>
+    <color name="accessicomm_high_contrast_primary_variant">#FF0000CC</color>
+    <color name="accessicomm_high_contrast_secondary">#FF00FF00</color>
+    <color name="accessicomm_high_contrast_secondary_variant">#FF00CC00</color>
+    <color name="accessicomm_high_contrast_on_primary">#FFFFFFFF</color>
+    <color name="accessicomm_high_contrast_on_secondary">#FF000000</color>
+    <color name="accessicomm_high_contrast_surface">#FFFFFFFF</color>
+    <color name="accessicomm_high_contrast_on_surface">#FF000000</color>
+    <color name="accessicomm_high_contrast_background">#FFFFFFFF</color>
+    <color name="accessicomm_high_contrast_on_background">#FF000000</color>
+    <color name="accessicomm_high_contrast_error">#FFFF0000</color>
+    <color name="accessicomm_high_contrast_on_error">#FFFFFFFF</color>
+
+    <!-- Dark Theme Colors -->
+    <color name="accessicomm_primary_dark">#FF90CAF9</color>
+    <color name="accessicomm_primary_variant_dark">#FF42A5F5</color>
+    <color name="accessicomm_secondary_dark">#FF80CBC4</color>
+    <color name="accessicomm_secondary_variant_dark">#FF4DB6AC</color>
+    <color name="accessicomm_on_primary_dark">#FF000000</color>
+    <color name="accessicomm_on_secondary_dark">#FF000000</color>
+    <color name="accessicomm_surface_dark">#FF1C1B1F</color>
+    <color name="accessicomm_on_surface_dark">#FFE6E1E5</color>
+    <color name="accessicomm_background_dark">#FF1C1B1F</color>
+    <color name="accessicomm_on_background_dark">#FFE6E1E5</color>
+    <color name="accessicomm_error_dark">#FFFFB4AB</color>
+    <color name="accessicomm_on_error_dark">#FF690005</color>
+
+    <!-- Emergency Colors (Red Alert) -->
+    <color name="accessicomm_emergency_primary">#FFD32F2F</color>
+    <color name="accessicomm_emergency_primary_variant">#FFB71C1C</color>
+    <color name="accessicomm_emergency_secondary">#FFFFCDD2</color>
+    <color name="accessicomm_emergency_secondary_variant">#FFEF9A9A</color>
+    <color name="accessicomm_emergency_on_primary">#FFFFFFFF</color>
+    <color name="accessicomm_emergency_on_secondary">#FF000000</color>
+    <color name="accessicomm_emergency_surface">#FFFFF5F5</color>
+    <color name="accessicomm_emergency_on_surface">#FF000000</color>
+    <color name="accessicomm_emergency_background">#FFFFF5F5</color>
+    <color name="accessicomm_emergency_on_background">#FF000000</color>
+    <color name="accessicomm_emergency_error">#FFB71C1C</color>
+    <color name="accessicomm_emergency_on_error">#FFFFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="accessicomm_success">#FF4CAF50</color>
+    <color name="accessicomm_warning">#FFFF9800</color>
+    <color name="accessicomm_info">#FF2196F3</color>
+
+    <!-- Accessibility Colors -->
+    <color name="accessicomm_focus">#FF6200EE</color>
+    <color name="accessicomm_selected">#FFE3F2FD</color>
+    <color name="accessicomm_disabled">#FFBDBDBD</color>
+    <color name="accessicomm_disabled_text">#FF757575</color>
+
+    <!-- Sign Language Confidence Colors -->
+    <color name="sign_confidence_low">#FFFF5722</color>
+    <color name="sign_confidence_medium">#FFFF9800</color>
+    <color name="sign_confidence_high">#FF4CAF50</color>
+
+    <!-- Visual Assistant Colors -->
+    <color name="visual_object_detected">#FF4CAF50</color>
+    <color name="visual_text_detected">#FF2196F3</color>
+    <color name="visual_face_recognized">#FF9C27B0</color>
+    <color name="visual_scanning">#FFFF9800</color>
+
+    <!-- Haptic Pattern Colors -->
+    <color name="haptic_message">#FF2196F3</color>
+    <color name="haptic_call">#FF4CAF50</color>
+    <color name="haptic_alert">#FFFF9800</color>
+    <color name="haptic_emergency">#FFF44336</color>
+    <color name="haptic_success">#FF4CAF50</color>
+    <color name="haptic_error">#FFF44336</color>
+
+    <!-- Transparent colors -->
+    <color name="transparent">#00000000</color>
+    <color name="semi_transparent_black">#80000000</color>
+    <color name="semi_transparent_white">#80FFFFFF</color>
+
+    <!-- Gradient colors -->
+    <color name="gradient_start">#FF1976D2</color>
+    <color name="gradient_end">#FF03DAC6</color>
+
+</resources>

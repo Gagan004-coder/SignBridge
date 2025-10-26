@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tablet-specific dimensions -->
+    <dimen name="margin_medium">24dp</dimen>
+    <dimen name="margin_large">32dp</dimen>
+    <dimen name="margin_xlarge">48dp</dimen>
+    
+    <dimen name="padding_medium">24dp</dimen>
+    <dimen name="padding_large">32dp</dimen>
+    <dimen name="padding_xlarge">48dp</dimen>
+    
+    <dimen name="text_size_medium">16sp</dimen>
+    <dimen name="text_size_large">18sp</dimen>
+    <dimen name="text_size_xlarge">20sp</dimen>
+    <dimen name="text_size_title">28sp</dimen>
+    <dimen name="text_size_headline">32sp</dimen>
+    
+    <dimen name="button_height">56dp</dimen>
+    <dimen name="button_height_large">64dp</dimen>
+    
+    <dimen name="navigation_height">64dp</dimen>
+    <dimen name="bottom_navigation_height">88dp</dimen>
+    
+    <dimen name="camera_button_size">88dp</dimen>
+    <dimen name="emergency_button_size">140dp</dimen>
+    <dimen name="emergency_button_corner_radius">70dp</dimen>
+    
+    <dimen name="message_bubble_max_width">400dp</dimen>
+</resources>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base theme for AccessiComm (Material3) -->
+    <style name="Theme.AccessiComm" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary colors -->
+        <item name="colorPrimary">@color/accessicomm_primary</item>
+        <item name="colorPrimaryContainer">@color/accessicomm_primary_variant</item>
+        <item name="colorOnPrimary">@color/accessicomm_on_primary</item>
+
+        <!-- Secondary colors -->
+        <item name="colorSecondary">@color/accessicomm_secondary</item>
+        <item name="colorSecondaryContainer">@color/accessicomm_secondary_variant</item>
+        <item name="colorOnSecondary">@color/accessicomm_on_secondary</item>
+
+        <!-- Surface / Background -->
+        <item name="colorSurface">@color/accessicomm_surface</item>
+        <item name="colorOnSurface">@color/accessicomm_on_surface</item>
+
+        <!-- Error -->
+        <item name="colorError">@color/accessicomm_error</item>
+        <item name="colorOnError">@color/accessicomm_on_error</item>
+
+        <!-- Typography -->
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <!-- High Contrast theme -->
+    <style name="Theme.AccessiComm.HighContrast" parent="Theme.AccessiComm">
+        <item name="colorPrimary">@color/accessicomm_high_contrast_primary</item>
+        <item name="colorPrimaryContainer">@color/accessicomm_high_contrast_primary_variant</item>
+        <item name="colorSecondary">@color/accessicomm_high_contrast_secondary</item>
+        <item name="colorSecondaryContainer">@color/accessicomm_high_contrast_secondary_variant</item>
+        <item name="colorOnPrimary">@color/accessicomm_high_contrast_on_primary</item>
+        <item name="colorOnSecondary">@color/accessicomm_high_contrast_on_secondary</item>
+        <item name="colorSurface">@color/accessicomm_high_contrast_surface</item>
+        <item name="colorOnSurface">@color/accessicomm_high_contrast_on_surface</item>
+        <item name="colorError">@color/accessicomm_high_contrast_error</item>
+        <item name="colorOnError">@color/accessicomm_high_contrast_on_error</item>
+    </style>
+
+    <!-- Dark theme -->
+    <style name="Theme.AccessiComm.Dark" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accessicomm_primary_dark</item>
+        <item name="colorPrimaryContainer">@color/accessicomm_primary_variant_dark</item>
+        <item name="colorOnPrimary">@color/accessicomm_on_primary_dark</item>
+
+        <item name="colorSecondary">@color/accessicomm_secondary_dark</item>
+        <item name="colorSecondaryContainer">@color/accessicomm_secondary_variant_dark</item>
+        <item name="colorOnSecondary">@color/accessicomm_on_secondary_dark</item>
+
+        <item name="colorSurface">@color/accessicomm_surface_dark</item>
+        <item name="colorOnSurface">@color/accessicomm_on_surface_dark</item>
+
+        <item name="colorError">@color/accessicomm_error_dark</item>
+        <item name="colorOnError">@color/accessicomm_on_error_dark</item>
+    </style>
+
+    <!-- Emergency theme -->
+    <style name="Theme.AccessiComm.Emergency" parent="Theme.AccessiComm">
+        <item name="colorPrimary">@color/accessicomm_emergency_primary</item>
+        <item name="colorPrimaryContainer">@color/accessicomm_emergency_primary_variant</item>
+        <item name="colorOnPrimary">@color/accessicomm_emergency_on_primary</item>
+
+        <item name="colorSecondary">@color/accessicomm_emergency_secondary</item>
+        <item name="colorSecondaryContainer">@color/accessicomm_emergency_secondary_variant</item>
+        <item name="colorOnSecondary">@color/accessicomm_emergency_on_secondary</item>
+
+        <item name="colorSurface">@color/accessicomm_emergency_surface</item>
+        <item name="colorOnSurface">@color/accessicomm_emergency_on_surface</item>
+
+        <item name="colorError">@color/accessicomm_emergency_error</item>
+        <item name="colorOnError">@color/accessicomm_emergency_on_error</item>
+    </style>
+
+</resources>

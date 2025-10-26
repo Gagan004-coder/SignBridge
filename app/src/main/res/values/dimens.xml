@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base dimensions -->
+    <dimen name="margin_small">8dp</dimen>
+    <dimen name="margin_medium">16dp</dimen>
+    <dimen name="margin_large">24dp</dimen>
+    <dimen name="margin_xlarge">32dp</dimen>
+    
+    <!-- Padding dimensions -->
+    <dimen name="padding_small">8dp</dimen>
+    <dimen name="padding_medium">16dp</dimen>
+    <dimen name="padding_large">24dp</dimen>
+    <dimen name="padding_xlarge">32dp</dimen>
+    
+    <!-- Text sizes -->
+    <dimen name="text_size_small">12sp</dimen>
+    <dimen name="text_size_medium">14sp</dimen>
+    <dimen name="text_size_large">16sp</dimen>
+    <dimen name="text_size_xlarge">18sp</dimen>
+    <dimen name="text_size_xxlarge">20sp</dimen>
+    <dimen name="text_size_title">24sp</dimen>
+    <dimen name="text_size_headline">28sp</dimen>
+    
+    <!-- Button dimensions -->
+    <dimen name="button_height">48dp</dimen>
+    <dimen name="button_height_small">36dp</dimen>
+    <dimen name="button_height_large">56dp</dimen>
+    <dimen name="button_corner_radius">8dp</dimen>
+    <dimen name="button_corner_radius_small">4dp</dimen>
+    <dimen name="button_corner_radius_large">12dp</dimen>
+    
+    <!-- Card dimensions -->
+    <dimen name="card_corner_radius">12dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="card_elevation_large">8dp</dimen>
+    
+    <!-- Icon dimensions -->
+    <dimen name="icon_size_small">16dp</dimen>
+    <dimen name="icon_size_medium">24dp</dimen>
+    <dimen name="icon_size_large">32dp</dimen>
+    <dimen name="icon_size_xlarge">48dp</dimen>
+    <dimen name="icon_size_xxlarge">64dp</dimen>
+    
+    <!-- Navigation dimensions -->
+    <dimen name="navigation_height">56dp</dimen>
+    <dimen name="bottom_navigation_height">80dp</dimen>
+    
+    <!-- Camera dimensions -->
+    <dimen name="camera_preview_corner_radius">16dp</dimen>
+    <dimen name="camera_button_size">72dp</dimen>
+    <dimen name="camera_button_margin">24dp</dimen>
+    
+    <!-- Emergency dimensions -->
+    <dimen name="emergency_button_size">120dp</dimen>
+    <dimen name="emergency_button_corner_radius">60dp</dimen>
+    
+    <!-- Accessibility dimensions -->
+    <dimen name="accessibility_touch_target">48dp</dimen>
+    <dimen name="accessibility_focus_ring">2dp</dimen>
+    
+    <!-- Spacing for different screen densities -->
+    <dimen name="spacing_1x">4dp</dimen>
+    <dimen name="spacing_2x">8dp</dimen>
+    <dimen name="spacing_3x">12dp</dimen>
+    <dimen name="spacing_4x">16dp</dimen>
+    <dimen name="spacing_5x">20dp</dimen>
+    <dimen name="spacing_6x">24dp</dimen>
+    <dimen name="spacing_8x">32dp</dimen>
+    <dimen name="spacing_10x">40dp</dimen>
+    <dimen name="spacing_12x">48dp</dimen>
+    <dimen name="spacing_16x">64dp</dimen>
+    <dimen name="spacing_20x">80dp</dimen>
+    <dimen name="spacing_24x">96dp</dimen>
+    
+    <!-- Screen breakpoints -->
+    <dimen name="breakpoint_small">600dp</dimen>
+    <dimen name="breakpoint_medium">840dp</dimen>
+    <dimen name="breakpoint_large">1200dp</dimen>
+    
+    <!-- Sign language detection dimensions -->
+    <dimen name="sign_detection_confidence_bar_height">4dp</dimen>
+    <dimen name="sign_detection_confidence_bar_width">200dp</dimen>
+    
+    <!-- Visual assistant dimensions -->
+    <dimen name="visual_overlay_corner_radius">8dp</dimen>
+    <dimen name="visual_overlay_stroke_width">2dp</dimen>
+    
+    <!-- Message bubble dimensions -->
+    <dimen name="message_bubble_corner_radius">16dp</dimen>
+    <dimen name="message_bubble_corner_radius_small">8dp</dimen>
+    <dimen name="message_bubble_max_width">280dp</dimen>
+    
+    <!-- Haptic feedback dimensions -->
+    <dimen name="haptic_pattern_duration">100dp</dimen>
+    <dimen name="haptic_pattern_interval">50dp</dimen>
+</resources>

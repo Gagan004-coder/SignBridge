@@ -1,0 +1,125 @@
+<resources>
+    <string name="app_name">AccessiComm</string>
+    
+    <!-- App Description -->
+    <string name="app_description">Inclusive communication platform for deaf, blind, and speech-impaired individuals</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_sign_translator">Sign Translator</string>
+    <string name="nav_visual_assistant">Visual Assistant</string>
+    <string name="nav_messages">Messages</string>
+    <string name="nav_emergency">Emergency</string>
+    <string name="nav_settings">Settings</string>
+    
+    <!-- Accessibility Modes -->
+    <string name="accessibility_mode_deaf">Deaf/Hard of Hearing</string>
+    <string name="accessibility_mode_blind">Blind/Visually Impaired</string>
+    <string name="accessibility_mode_speech_impaired">Speech Impaired</string>
+    <string name="accessibility_mode_none">None</string>
+    
+    <!-- Common Actions -->
+    <string name="action_start">Start</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_capture">Capture</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_share">Share</string>
+    
+    <!-- Emergency -->
+    <string name="emergency_sos">SOS Emergency</string>
+    <string name="emergency_triggered">Emergency Alert Triggered</string>
+    <string name="emergency_cancel">Cancel Emergency</string>
+    <string name="emergency_contacts">Emergency Contacts</string>
+    
+    <!-- Permissions -->
+    <string name="permission_camera_title">Camera Permission</string>
+    <string name="permission_camera_message">AccessiComm needs camera access to translate sign language and provide visual assistance.</string>
+    <string name="permission_microphone_title">Microphone Permission</string>
+    <string name="permission_microphone_message">AccessiComm needs microphone access for speech recognition and audio alerts.</string>
+    <string name="permission_location_title">Location Permission</string>
+    <string name="permission_location_message">AccessiComm needs location access for emergency features and location sharing.</string>
+    
+    <!-- Error Messages -->
+    <string name="error_camera_not_available">Camera not available</string>
+    <string name="error_microphone_not_available">Microphone not available</string>
+    <string name="error_network_unavailable">Network unavailable</string>
+    <string name="error_ml_model_loading">Failed to load AI model</string>
+    <string name="error_permission_denied">Permission denied</string>
+    
+    <!-- Success Messages -->
+    <string name="success_translation">Translation successful</string>
+    <string name="success_message_sent">Message sent</string>
+    <string name="success_settings_saved">Settings saved</string>
+    
+    <!-- Accessibility -->
+    <string name="accessibility_high_contrast">High Contrast Mode</string>
+    <string name="accessibility_large_text">Large Text</string>
+    <string name="accessibility_screen_reader">Screen Reader Support</string>
+    <string name="accessibility_voice_commands">Voice Commands</string>
+    <string name="accessibility_haptic_feedback">Haptic Feedback</string>
+    
+    <!-- Sign Language -->
+    <string name="sign_detection_started">Sign detection started</string>
+    <string name="sign_detection_stopped">Sign detection stopped</string>
+    <string name="sign_confidence_low">Low confidence - try again</string>
+    <string name="sign_confidence_medium">Medium confidence</string>
+    <string name="sign_confidence_high">High confidence</string>
+    
+    <!-- Visual Assistant -->
+    <string name="visual_scanning">Scanning...</string>
+    <string name="visual_objects_detected">Objects detected: %1$d</string>
+    <string name="visual_text_detected">Text detected</string>
+    <string name="visual_face_recognized">Face recognized: %1$s</string>
+    <string name="visual_no_objects">No objects detected</string>
+    <string name="visual_no_text">No text detected</string>
+    
+    <!-- Messaging -->
+    <string name="message_type_text">Text</string>
+    <string name="message_type_voice">Voice</string>
+    <string name="message_type_sign">Sign Language</string>
+    <string name="message_type_image">Image</string>
+    <string name="message_typing">Typing...</string>
+    <string name="message_sending">Sending...</string>
+    <string name="message_sent">Sent</string>
+    <string name="message_delivered">Delivered</string>
+    <string name="message_read">Read</string>
+    
+    <!-- Settings -->
+    <string name="settings_general">General</string>
+    <string name="settings_accessibility">Accessibility</string>
+    <string name="settings_communication">Communication</string>
+    <string name="settings_privacy">Privacy</string>
+    <string name="settings_about">About</string>
+    <string name="settings_help">Help &amp; Support</string>
+    
+    <!-- Onboarding -->
+    <string name="onboarding_welcome_title">Welcome to AccessiComm</string>
+    <string name="onboarding_welcome_subtitle">Breaking down communication barriers with AI-powered accessibility</string>
+    <string name="onboarding_accessibility_title">Choose Your Accessibility Profile</string>
+    <string name="onboarding_accessibility_subtitle">This helps us customize the app for your needs</string>
+    <string name="onboarding_permissions_title">Grant Permissions</string>
+    <string name="onboarding_permissions_subtitle">We need these permissions to provide full functionality</string>
+    <string name="onboarding_complete_title">You\'re All Set!</string>
+    <string name="onboarding_complete_subtitle">AccessiComm is ready to help you communicate</string>
+    
+    <!-- Quick Phrases -->
+    <string name="quick_phrases_greetings">Greetings</string>
+    <string name="quick_phrases_questions">Questions</string>
+    <string name="quick_phrases_emergency">Emergency</string>
+    <string name="quick_phrases_shopping">Shopping</string>
+    <string name="quick_phrases_directions">Directions</string>
+    
+    <!-- Haptic Patterns -->
+    <string name="haptic_message">Message</string>
+    <string name="haptic_call">Call</string>
+    <string name="haptic_alert">Alert</string>
+    <string name="haptic_emergency">Emergency</string>
+    <string name="haptic_success">Success</string>
+    <string name="haptic_error">Error</string>
+    
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "375116226770",
+    "project_id": "signbridge-9dbaa",
+    "storage_bucket": "signbridge-9dbaa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:375116226770:android:fa7b0ec895d47fddd78d0b",
+        "android_client_info": {
+          "package_name": "com.accessicomm.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAd89_PQRVK_gGC_DOOwHr3M_5kKh1xB7I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
